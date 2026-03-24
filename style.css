@@ -1,0 +1,147 @@
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        body,html{
+            height: 100%;
+            width: 100%;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            background-color: rgb(253, 242, 244);
+        }
+        .heading{
+            margin-top: 30px;
+            margin-bottom: 8px;
+            margin-left: 20%;
+        }
+        .subheading{
+            margin-left: 30%;
+            margin-bottom: 30px;
+            color: gray;
+        }
+        .card{
+            background-color: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .card-title{
+            color: grey;
+            margin-bottom: 10px;
+        }
+        .emoj-btn{
+            padding: 15px;
+            margin-right: 5px;
+            border-radius: 20px;
+            border: 2px solid rgb(223, 222, 222);
+            background-color: white;
+            transition: transform 0.2s ease;
+        }
+
+        .emoj-btn:hover{
+            transform:translateY(-5px); /* moves up 5px */ ;/* 10% bigger on hover  0.9 10% smaller scale(1.1)*/
+        }
+        .rad.selected{
+            border: 2px solid orange;
+            color: orange;
+        }
+        .good.selected{
+            border: 2px solid rgb(21, 211, 21);
+            color:rgb(21, 211, 21);
+        }
+        .meh.selected{
+            border: 2px solid rgb(70, 168, 201);
+            color: rgb(70, 168, 201);
+        }
+        .bad.selected{
+            border: 2px solid purple;
+            color: purple;
+        }
+        .awful.selected{
+            border: 2px solid red;
+            color: red;
+        }
+        .emoji{
+            font-size: xx-large;
+            margin: 15px 10px;
+        }
+
+        /* note styling */
+        #note{
+            resize: none; /*to remove slant lines*/
+            border: 2px solid rgb(231, 223, 223);
+            width: 100%;
+            height: 80px;
+            padding: 10px;
+            border-radius: 15px;
+            margin-bottom: 10px;
+        }
+        #note::placeholder{ /*add color to placeholder*/
+            color: rgb(206, 199, 199);
+        }
+        #note:focus{
+            border:2px solid rgb(194, 186, 186);
+            outline: none;
+        }
+        .log-btn{
+            width: 100%;
+            color: white;
+            border: none;
+            background-color:rgb(48, 47, 47) ;
+            padding: 10px;
+            font-size: large;
+            border-radius: 10px;
+             transition: transform 0.2s ease;
+        }
+        .log-btn:hover{
+            background-color:rgb(86, 84, 84) ;
+            transform:translateY(-5px);
+        }
+
+        /* past entries styling */
+        .entry-heading{
+            margin-left: 20px;
+        }
+        .emoji-display{
+            font-size: xx-large;
+            vertical-align: middle;
+        }
+        .mood-name{
+            font-weight: bold;
+            font-size: large;
+            margin: 0px 5px;
+            vertical-align: middle;
+        }
+        .date{
+            color:rgb(194, 186, 186) ;
+        }
+        .del{
+            color: rgb(129, 123, 123);
+            font-size: large;
+            margin-left: 270px;
+            vertical-align:top;
+            background-color: white;
+            border: none;
+        }
+        .del:hover{
+            color: red;
+        }
+        .note-display{
+            margin-left: 50px;
+            color:rgb(102, 99, 99) ;
+        }
+
+        /* added bu cluade */
+        .log-btn:disabled {
+  background-color: rgb(200, 200, 200);
+  color: rgb(150, 150, 150);
+  cursor: not-allowed;
+  transform: none; /* disable the hover lift too */
+}
+.ending{
+    display:none;
+}

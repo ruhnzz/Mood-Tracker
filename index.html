@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1 class="heading">📩How are you feeling?</h1>
+    <p class="subheading">Log your mood, one day at a time.</p>
+
+    <!-- mood card -->
+    <div class="card">
+        <p class="card-title">TODAY'S MOOD</p>
+        <button class="emoj-btn rad ">
+            <span class="emoji">🤩</span>
+            <div class="emoji-name">Rad</div>
+        </button>
+        <button class="emoj-btn good ">
+            <span class="emoji">😊</span>
+            <div class="emoji-name">Good</div>
+        </button>
+        <button class="emoj-btn meh">
+            <span class="emoji">😐</span>
+            <div class="emoji-name">Meh</div>
+        </button>
+        <button class="emoj-btn bad ">
+            <span class="emoji">😞</span>
+            <div class="emoji-name">bad</div>
+        </button>
+        <button class="emoj-btn awful">
+            <span class="emoji">😩</span>
+            <div class="emoji-name">Awful</div>
+        </button>
+    </div>
+
+    <!-- note card -->
+     <div class="card">
+        <p class="card-title">ADD A NOTE (OPTIONAL)</p>
+        <textarea name="note" id="note" placeholder="What's on your mind today?"></textarea>
+        <br>
+        <button class="log-btn" disabled>Log my mood</button>
+     </div>
+     <!-- entries -->
+       <div class="entryDisplay">
+      <!--<h2 class="entry-heading">Past entires</h2>
+      <div class="card">
+        <span class="emoji-diplay">😐</span>
+        <span class="mood-name">Meh</span>
+        <span class="date">Fri, Mar 20,5:20 PM</span>
+                <span><button class="del">X</button></span>
+
+        <div class="note-display">sad</div>
+      </div>-->
+</div> 
+     <!-- if no entries yet -->
+      <p class="subheading ending">No entries yet - log your first mood above!</p>
+      </div>
+      <script src="script.js">
+      </script>
+</body>
+</html>
