@@ -450,3 +450,14 @@ Pseudo‑class (:disabled)
 * Reusable functions
 
 ---
+<img width="915" height="727" alt="Screenshot 2026-03-24 182547" src="https://github.com/user-attachments/assets/ce3c2c75-7450-4fa4-9018-daa3e724663f" />
+
+<img width="793" height="822" alt="Screenshot 2026-03-24 182624" src="https://github.com/user-attachments/assets/f4f250ba-804d-4663-bb6e-6da9dcd3b29d" />
+
+<img width="774" height="865" alt="Screenshot 2026-03-24 182705" src="https://github.com/user-attachments/assets/9dae3e9d-c3f7-4996-9d63-f369abb2631b" />
+
+<img width="816" height="879" alt="Screenshot 2026-03-24 182720" src="https://github.com/user-attachments/assets/fa9d0165-bf3e-4e96-8398-8952f13469ed" />
+
+
+
+
